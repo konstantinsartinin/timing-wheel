@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/benchmarks/">
+    <Project Path="benchmarks/Escapement.Benchmarks/Escapement.Benchmarks.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Escapement/Escapement.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Escapement.Tests/Escapement.Tests.csproj" />
+  </Folder>
+</Solution>
