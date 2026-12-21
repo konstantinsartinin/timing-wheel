@@ -100,3 +100,7 @@ Includes a randomized model test that fires 20,000 random schedules, moves, remo
 ## Licence
 
 MIT
+
+---
+
+*By [Kostya Sartinin](https://sartin.in) · Writeup: [The summon expired on time. That was the bug](https://sartin.in/posts/timing-wheel.html) · Canonical mirror on [git.sartin.in](https://git.sartin.in/timing-wheel/about/)*
